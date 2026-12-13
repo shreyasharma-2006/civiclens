@@ -1,8 +1,6 @@
 {
-  "name": "civiclens",
+  "name": "civiclens-netlify",
   "version": "1.0.0",
-  "description": "CivicLens Bengaluru - community issue reporting and prioritisation",
-  "main": "server.js",
-  "scripts": { "start": "node server.js" },
-  "dependencies": { "express": "^4.19.2" }
+  "private": true,
+  "dependencies": { "@netlify/blobs": "^11.1.13" }
 }
